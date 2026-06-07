@@ -1,0 +1,1 @@
+Run npm install then node index.js to start locally.
